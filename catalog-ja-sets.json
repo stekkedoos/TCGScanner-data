@@ -173,7 +173,7 @@
 {"id":"tcp24444","name":"スターターセットMEGA メガゲンガーex","sources":[{"kind":"tcgplayer","id":"24444"}],"added":"2026-10-29","code":"MBG","released":"2025-09-12","official":21,"total":22},
 {"id":"tcp24445","name":"スターターセットMEGA メガディアンシーex","sources":[{"kind":"tcgplayer","id":"24445"}],"added":"2026-10-29","code":"MBD","released":"2025-09-05","official":21,"total":22},
 {"id":"tcp24781","name":"Mega Evolution Era Unnumbered Energies","sources":[{"kind":"tcgplayer","id":"24781"}],"added":"2026-10-29","released":"2025-09-05","total":4},
-{"id":"tcp24423","name":"M-P Promotional Cards","sources":[{"kind":"tcgplayer","id":"24423"}],"added":"2026-10-29","code":"M-P","released":"2025-07-28","total":9,"logo":"https://den-media.pokellector.com/logos/Mega-Series-Promos.logo.419.png","symbol":"https://den-media.pokellector.com/logos/Mega-Series-Promos.symbol.419.png","hosted":["logo","symbol"]},
+{"id":"tcp24423","name":"M-P Promotional Cards","sources":[{"kind":"tcgplayer","id":"24423"}],"added":"2026-10-29","code":"M-P","released":"2025-07-28","total":32,"logo":"https://den-media.pokellector.com/logos/Mega-Series-Promos.logo.419.png","symbol":"https://den-media.pokellector.com/logos/Mega-Series-Promos.symbol.419.png","hosted":["logo","symbol"]},
 {"id":"tcp24399","name":"m1L: Mega Brave","sources":[{"kind":"tcgplayer","id":"24399"}],"added":"2026-10-29","code":"M1L","released":"2025-08-01","official":63,"total":1,"logo":"https://den-media.pokellector.com/logos/Mega-Brave.logo.416.png","symbol":"https://den-media.pokellector.com/logos/Mega-Brave.symbol.416.png","hosted":["logo","symbol"]},
 {"id":"tcp24420","name":"Scarlet & Violet Era Unnumbered Energies","sources":[{"kind":"tcgplayer","id":"24420"}],"added":"2026-10-29","released":"2025-08-01","total":16},
 {"id":"tcp24231","name":"スターターセットex マリィのモルペコ&オーロンゲex","sources":[{"kind":"tcgplayer","id":"24231"}],"added":"2026-10-29","code":"SVOM","released":"2025-02-21","official":19,"total":20},
@@ -482,5 +482,6 @@
 {"id":"WCS23","name":"ポケモンワールドチャンピオンシップス2023横浜 記念デッキ「ピカチュウ」","sources":[{"kind":"tcgdex","id":"WCS23"}],"added":"2026-11-09","series":"ポケモンカードゲーム スカーレット&バイオレット","released":"2023-07-28","official":30,"total":30,"review":true},
 {"id":"BW3b","name":"ヘイルブリザード","sources":[{"kind":"tcgdex","id":"BW3b"}],"added":"2026-11-16","series":"BW","released":"2011-09-16","official":52,"total":52,"review":true},
 {"id":"BW8b","name":"ライデンナックル","sources":[{"kind":"tcgdex","id":"BW8b"}],"added":"2026-11-16","series":"BW","released":"2012-12-14","official":51,"total":51,"review":true},
-{"id":"tcp24945","name":"mG: Mega Feraligatr ex, Mega Dragonite ex, and Mega Gengar ex Special Deck Set","sources":[{"kind":"tcgplayer","id":"24945"}],"added":"2026-11-16","code":"mG","released":"2026-11-13","official":38,"total":38,"review":true}
+{"id":"tcp24945","name":"mG: Mega Feraligatr ex, Mega Dragonite ex, and Mega Gengar ex Special Deck Set","sources":[{"kind":"tcgplayer","id":"24945"}],"added":"2026-11-16","code":"mG","released":"2026-11-13","official":38,"total":38,"review":true},
+{"id":"tcp24956","name":"M7: Aura Seeker","sources":[{"kind":"tcgplayer","id":"24956"}],"added":"2026-11-30","code":"m7","released":"2026-11-27","official":78,"total":113,"review":true}
 ]
